@@ -4,7 +4,7 @@ plugins {
     id "de.monticore.generator"  version "$mc_version" // MontiCore Plugin
     id "maven-publish"
     id "com.gradleup.shadow" version "$shadow_plugin_version"
-    id "io.github.themrmilchmann.ecj" version "0.2.0"
+    id "io.github.themrmilchmann.ecj" version "$ecj_plugin_version"
 }
 
 group = "de.monticore.lang"
@@ -38,7 +38,7 @@ repositories {
 layout.buildDirectory = layout.projectDirectory.dir("target")
 
 ecj {
-  compilerVersion = "3.44.0"
+  compilerVersion = "$ecj_version"
 }
 
 java {
